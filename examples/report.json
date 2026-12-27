@@ -1,0 +1,43 @@
+{
+  "blank_records": [
+    [],
+    []
+  ],
+  "duplicates": [],
+  "left_only": [],
+  "right_only": [],
+  "changed": [
+    {
+      "key": {
+        "id": "001"
+      },
+      "fields": {
+        "amount": [
+          "10",
+          "15"
+        ]
+      }
+    },
+    {
+      "key": {
+        "id": "002"
+      },
+      "fields": {
+        "amount": [
+          "20",
+          "15"
+        ]
+      }
+    }
+  ],
+  "within_tolerance": [],
+  "unchanged": 1,
+  "totals": {
+    "amount": {
+      "left": "60",
+      "right": "60",
+      "delta": "0"
+    }
+  },
+  "match": false
+}
