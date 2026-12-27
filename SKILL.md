@@ -1,6 +1,6 @@
 ---
 name: csv-reconcile
-description: Compare two CSV exports by record key, investigate missing or duplicate IDs, and explain discrepancies even when totals agree.
+description: Compare two CSV files by ID or composite key. Find missing rows, duplicate keys and changed values, and reconcile numeric totals even when differences cancel out.
 ---
 
 Identify left and right exports and confirm the matching columns from the request or unambiguous headers. Ask if multiple plausible keys exist. Preserve identifiers as text. Only sum user-selected additive measures in compatible units.

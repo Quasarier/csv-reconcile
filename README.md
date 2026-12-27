@@ -7,6 +7,8 @@
 ![OpenCode](https://img.shields.io/badge/OpenCode-demo_passed-267054)
 ![MIT](https://img.shields.io/badge/license-MIT-5A4678)
 
+Compare two CSV files by ID or composite key. Find missing rows, duplicate keys and changed values, and reconcile numeric totals even when differences cancel out. [View csv-reconcile on skills.sh](https://skills.sh/quasarier/agent-skills/csv-reconcile)
+
 Both exports total 60. Order 001 gained 5 and order 002 lost 5. This [sample report](examples/report.json) shows both changes.
 
 ## Try it
